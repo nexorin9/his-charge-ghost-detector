@@ -1,0 +1,33 @@
+{
+  "name": "his-charge-ghost-detector",
+  "version": "1.0.0",
+  "description": "HIS收费幽灵对冲检测器 - 用图异常检测算法识别跨科室收费对冲模式",
+  "main": "dist/index.js",
+  "bin": {
+    "his-ghost": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "his",
+    "hospital",
+    "charge-detection",
+    "graph-analysis",
+    "medical"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  }
+}
